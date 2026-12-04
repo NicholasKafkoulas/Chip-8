@@ -1,0 +1,43 @@
+IBM Logo: No quirks
+
+Pong (alt): No quirks
+
+Tetris: No quirks
+
+Breakout: No quirks, game speed dependent
+
+Space Invaders: Shift
+
+Brix: No quirks, game speed dependent
+
+Chip8 Picture: No quirks
+
+Chip8 emulator Logo: No quirks
+
+Clock Program: No quirks
+
+Delay Timer Test: No quirks
+
+Keypad Test: BROKEN??? (weird graphics from soft-reset)
+
+Maze (alt): No quirks
+
+Maze: No quirks
+
+Particle Demo: No quirks
+
+Random Number Test: No quirks
+
+Sierpinski: No quirks
+
+Sirpinski: No quirks
+
+Stars: WORKS??? (just displays four or 5 pixels at rando spots)
+
+Trip8 Demo: No quirks
+
+Zero Demo: No quirks
+
+jason: BROKEN (idk what this even is)
+
+danm8ku: No quirks (expects 60,000 instructions/second, meant for XO-Chip)
